@@ -1,6 +1,6 @@
 <div align="center">
 
-# Early Warning System for Critical Patients
+# Deep learning based early warning system for critically ill patients
 
 ### AI-Inspired Clinical Deterioration Monitoring
 
